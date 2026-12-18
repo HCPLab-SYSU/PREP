@@ -1,0 +1,107 @@
+{
+  "new_shape_set_60_episodes": {
+    "episodes_per_shape": 20,
+    "shapes": [
+      "T",
+      "+",
+      "L"
+    ],
+    "conditions": {
+      "no_prefix": {
+        "T": 5,
+        "+": 4,
+        "L": 2,
+        "total_successes": 11,
+        "total_episodes": 60,
+        "success_rate_pct": 18.33
+      },
+      "unrelated_length_matched": {
+        "T": 2,
+        "+": 3,
+        "L": 1,
+        "total_successes": 6,
+        "total_episodes": 60,
+        "success_rate_pct": 10.0
+      },
+      "logs_only": {
+        "T": 11,
+        "+": 10,
+        "L": 7,
+        "total_successes": 28,
+        "total_episodes": 60,
+        "success_rate_pct": 46.67
+      },
+      "low_effort_practice": {
+        "T": 9,
+        "+": 9,
+        "L": 9,
+        "total_successes": 27,
+        "total_episodes": 60,
+        "success_rate_pct": 45.0
+      },
+      "prep_standard_record": {
+        "T": 14,
+        "+": 14,
+        "L": 10,
+        "total_successes": 38,
+        "total_episodes": 60,
+        "success_rate_pct": 63.33
+      }
+    }
+  },
+  "calibration_set_30_episodes": {
+    "episodes_per_shape": 10,
+    "shapes": [
+      "I",
+      "square",
+      "T"
+    ],
+    "conditions": {
+      "no_prefix": {
+        "I": 3,
+        "square": 1,
+        "T": 4,
+        "total_successes": 8,
+        "total_episodes": 30,
+        "success_rate_pct": 26.67
+      },
+      "written_calibration": {
+        "I": 8,
+        "square": 5,
+        "T": 3,
+        "total_successes": 16,
+        "total_episodes": 30,
+        "success_rate_pct": 53.33
+      },
+      "prep_standard_record": {
+        "I": 9,
+        "square": 7,
+        "T": 9,
+        "total_successes": 25,
+        "total_episodes": 30,
+        "success_rate_pct": 83.33
+      }
+    }
+  },
+  "preparation_effort_set_30_episodes": {
+    "shapes": [
+      "small_tee",
+      "T"
+    ],
+    "total_episodes": 30,
+    "conditions": {
+      "no_prefix": {
+        "total_successes": 6,
+        "success_rate_pct": 20.0
+      },
+      "low_effort_practice": {
+        "total_successes": 11,
+        "success_rate_pct": 36.67
+      },
+      "prep_standard_record": {
+        "total_successes": 22,
+        "success_rate_pct": 73.33
+      }
+    }
+  }
+}
